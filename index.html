@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio của Bùi Minh Lâm – Sinh viên CNTT năm 2 tìm vị trí thực tập Game Developer từ 01/2027." />
+  <meta property="og:title" content="Bùi Minh Lâm – Game Developer Intern" />
+  <meta property="og:description" content="Sinh viên CNTT năm 2 tìm vị trí thực tập Game Developer từ 01/2027." />
+  <meta property="og:url" content="https://lambda.github.io" />
+  <title>Bùi Minh Lâm – Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <span class="nav__logo">BML<span class="accent">.</span></span>
+      <ul class="nav__links">
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+      <button class="nav__burger" aria-label="Mở menu" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <p class="hero__greeting">Xin chào, tôi là</p>
+      <h1 class="hero__name">Bùi Minh Lâm</h1>
+      <h2 class="hero__title">Game Developer <span class="accent">Intern</span></h2>
+      <p class="hero__tagline">
+        Sinh viên CNTT năm 2 tìm vị trí thực tập Game Developer, biết xây dựng ứng dụng từ đặc tả đến bản chạy được.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">Xem dự án</a>
+        <a href="https://github.com/lambda" target="_blank" rel="noopener" class="btn btn--outline">GitHub</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__code-block">
+        <span class="code-line"><span class="kw">class</span> <span class="cls">BuiMinhLam</span> {</span>
+        <span class="code-line">  role = <span class="str">"Game Dev Intern"</span>;</span>
+        <span class="code-line">  school = <span class="str">"UET – năm 2"</span>;</span>
+        <span class="code-line">  available = <span class="str">"01/2027"</span>;</span>
+        <span class="code-line">  <span class="fn">build</span>() {</span>
+        <span class="code-line">    <span class="kw">return</span> <span class="str">"Sẵn sàng thực tập!"</span>;</span>
+        <span class="code-line">  }</span>
+        <span class="code-line">}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">Giới thiệu</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            Tôi là sinh viên năm 2 ngành Công nghệ Thông tin tại Trường Đại học Công nghệ (UET – ĐHQGHN),
+            với niềm đam mê phát triển game và các ứng dụng tương tác.
+          </p>
+          <p>
+            Tôi đang tìm kiếm vị trí thực tập Game Developer từ tháng <strong>01/2027</strong>
+            để áp dụng kiến thức lập trình vào dự án thực tế và học hỏi từ môi trường chuyên nghiệp.
+          </p>
+          <p>
+            Ngoài game, tôi quan tâm đến thuật toán, cấu trúc dữ liệu và tối ưu hiệu năng —
+            những nền tảng quan trọng cho bất kỳ dự án phần mềm nào.
+          </p>
+        </div>
+        <div class="about__cards">
+          <div class="info-card">
+            <span class="info-card__icon">🎓</span>
+            <div>
+              <strong>Trường</strong>
+              <span>Đại học Công nghệ – ĐHQGHN</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">📚</span>
+            <div>
+              <strong>Ngành / Năm</strong>
+              <span>Công nghệ Thông tin – Năm 2</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">📅</span>
+            <div>
+              <strong>Sẵn sàng thực tập</strong>
+              <span>Từ tháng 01/2027</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-card__icon">🎮</span>
+            <div>
+              <strong>Mục tiêu</strong>
+              <span>Game Developer Intern</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <h2 class="section__title">Kỹ năng</h2>
+      <div class="skills__grid">
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Đã dùng trong dự án</h3>
+          <div class="skill-tags">
+            <span class="tag tag--done">C#</span>
+            <span class="tag tag--done">Java</span>
+            <span class="tag tag--done">Python</span>
+            <span class="tag tag--done">HTML / CSS</span>
+            <span class="tag tag--done">SQL</span>
+            <span class="tag tag--done">Git</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group__title">Đang học</h3>
+          <div class="skill-tags">
+            <span class="tag tag--learning">Unity</span>
+            <span class="tag tag--learning">C++ (Unreal)</span>
+            <span class="tag tag--learning">Thuật toán & CTDL</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section__title">Dự án</h2>
+      <div class="projects__grid">
+
+        <!-- Project card template – thêm dự án thật vào đây -->
+        <article class="project-card project-card--placeholder">
+          <div class="project-card__header">
+            <span class="project-card__tag">Game</span>
+            <div class="project-card__links">
+              <a href="#" class="icon-link" title="Mã nguồn">
+                <!-- GitHub icon -->
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="#" class="icon-link" title="Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__name">Dự án sắp cập nhật</h3>
+          <p class="project-card__desc">Mô tả dự án sẽ được thêm vào đây. Mỗi thẻ gồm: vấn đề giải quyết, công nghệ sử dụng và link demo.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">C#</span>
+            <span class="tech-badge">Unity</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--placeholder">
+          <div class="project-card__header">
+            <span class="project-card__tag">Tool</span>
+            <div class="project-card__links">
+              <a href="#" class="icon-link" title="Mã nguồn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="#" class="icon-link" title="Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__name">Dự án sắp cập nhật</h3>
+          <p class="project-card__desc">Mô tả dự án sẽ được thêm vào đây. Mỗi thẻ gồm: vấn đề giải quyết, công nghệ sử dụng và link demo.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">SQL</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--placeholder">
+          <div class="project-card__header">
+            <span class="project-card__tag">Web</span>
+            <div class="project-card__links">
+              <a href="#" class="icon-link" title="Mã nguồn">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="#" class="icon-link" title="Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__name">Dự án sắp cập nhật</h3>
+          <p class="project-card__desc">Mô tả dự án sẽ được thêm vào đây. Mỗi thẻ gồm: vấn đề giải quyết, công nghệ sử dụng và link demo.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">Java</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <h2 class="section__title">Liên hệ</h2>
+      <p class="contact__sub">Tôi đang tìm vị trí thực tập Game Developer từ tháng 01/2027. Hãy liên hệ nếu bạn có cơ hội phù hợp!</p>
+      <div class="contact__links">
+        <a href="mailto:your@email.com" class="contact-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+          Email
+        </a>
+        <a href="https://github.com/lambda" target="_blank" rel="noopener" class="contact-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+        <a href="cv.pdf" class="contact-btn" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+          Tải CV
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Bùi Minh Lâm · Dựng bằng HTML/CSS thuần · <a href="https://github.com/lambda/lambda.github.io" target="_blank" rel="noopener">Mã nguồn</a></p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
